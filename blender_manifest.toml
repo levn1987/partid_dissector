@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "partid_dissector"
+version = "3.2.2"
+name = "PartID Dissector"
+tagline = "Non-destructive hard-surface segmentation and Color ID export"
+maintainer = "Leandro Ezequiel Allende"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = ["Mesh", "UV", "Bake", "Pipeline"]
+
+[permissions]
+files = "Save baked ID map PNG textures to disk"
