@@ -140,7 +140,7 @@ Bakes a flat, unlit 2D **`.png`** Color ID map via **Cycles `EMIT` at `1 sample`
 ## License
 
 Licensed under **GNU General Public License v3.0 or later (`GPL-3.0-or-later`)**.  
-See the included `LICENSE.txt` file for the full license text.
+See the included `LICENSE` file for the full license text.
 
 ---
 
