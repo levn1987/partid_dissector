@@ -34,7 +34,7 @@ If it saves you time, you can leave a voluntary donation: [PayPal.Me/CosmicOpera
 
 1. Open **Edit → Preferences → Get Extensions**.
 2. Click the **`∨`** menu (top-right) → **Install from Disk...**
-3. Select **`partid_dissector_v3_2_2.zip`** and enable **PartID Dissector**.
+3. Select **`partid_dissector-3.2.2.zip`** and enable **PartID Dissector**.
 4. Open the 3D Viewport sidebar (**`N`**) → **`PartID`** tab.
 
 *(If updating from an older version, disable/remove the previous version and restart Blender first.)*
